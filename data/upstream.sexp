@@ -1,5 +1,5 @@
 ;;;; upstream.sexp --- GENERATED. Provenance of data/user-agents.json.gz.
-(:upstream-version "2.1.272" :sha256
- "93e4b7f5ac22a4e92596c98aa0aaaf311292e7c07a94d651eb5f2f0e3253b2f8" :retrieved
- "2026-12-12" :record-count 10000 :source-url
+(:upstream-version "2.1.273" :sha256
+ "4bfe29a18c02ea87b46aab91ce2de7d308631a8cacf21f6b62621b673f85344b" :retrieved
+ "2026-12-13" :record-count 10000 :source-url
  "https://raw.githubusercontent.com/intoli/user-agents/master/src/user-agents.json.gz")
