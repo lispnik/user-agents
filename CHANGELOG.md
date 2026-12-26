@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.123 - 2026-12-26
+
+- Vendored the upstream dataset from intoli/user-agents 2.1.286.
+- 10,000 user agent records; SHA-256 `da149db1963cc5c35e311a294e76a3ec82f08ce3a5c7d76bcb46d835c9035324`.
+
 ## 1.0.122 - 2026-12-25
 
 - Vendored the upstream dataset from intoli/user-agents 2.1.285.
