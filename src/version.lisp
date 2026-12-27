@@ -10,19 +10,19 @@
 (in-package #:user-agents)
 
 (defparameter *version*
-  "1.0.123"
+  "1.0.124"
   "Version of this Common Lisp port. The patch component is bumped automatically whenever the vendored upstream dataset changes.")
 
 (defparameter *upstream-version*
-  "2.1.286"
+  "2.1.287"
   "Version of the intoli/user-agents npm package the vendored dataset came from.")
 
 (defparameter *data-sha256*
-  "da149db1963cc5c35e311a294e76a3ec82f08ce3a5c7d76bcb46d835c9035324"
+  "c9b7cc2b7fdaa3a922df5629d97281d6ce5d89a4ad48dbf35fb1d5bb708c6a9d"
   "SHA-256 of data/user-agents.json.gz, used to detect upstream changes.")
 
 (defparameter *data-retrieved*
-  "2026-12-26"
+  "2026-12-27"
   "Date the vendored dataset was downloaded, as YYYY-MM-DD.")
 
 (defparameter *data-record-count*
